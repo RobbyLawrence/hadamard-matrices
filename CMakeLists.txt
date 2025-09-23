@@ -20,14 +20,14 @@ find_library(NTL_LIB ntl
   HINTS /opt/homebrew/opt/ntl/lib /usr/local/lib)
 
 if(NOT GMP_INCLUDE_DIR OR NOT GMP_LIB)
-  message(FATAL_ERROR "Could not find GMP. Try: brew install gmp")
+    message(FATAL_ERROR "Could not find GMP. Try: brew install gmp")
 endif()
 if(NOT NTL_INCLUDE_DIR OR NOT NTL_LIB)
-  message(FATAL_ERROR "Could not find NTL. Try: brew install ntl")
+    message(FATAL_ERROR "Could not find NTL. Try: brew install ntl")
 endif()
 
 # Add your source files
-add_executable(ntl_test ntl_test.cpp)
+add_executable(ntl_test src/ntl_test.cpp)
 
 # Add include paths
 target_include_directories(ntl_test PRIVATE ${GMP_INCLUDE_DIR} ${NTL_INCLUDE_DIR})

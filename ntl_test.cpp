@@ -15,12 +15,12 @@ ZZX cyclotomic_poly(long n) {
         return phi;
     }
 
-    // Start with x^n - 1
+    // start with x^n - 1
     ZZX num;
     SetCoeff(num, n, 1);
     SetCoeff(num, 0, -1);
 
-    // Divide by all smaller cyclotomic polynomials
+    // divide by all smaller cyclotomic polynomials
     for (long d = 1; d < n; d++) {
         if (n % d == 0) {
             num /= cyclotomic_poly(d);
@@ -30,11 +30,9 @@ ZZX cyclotomic_poly(long n) {
 }
 
 int main() {
-    // Test: Φ₅(x) = x^4 + x^3 + x^2 + x + 1
     ZZX phi5 = cyclotomic_poly(5);
     cout << "Phi_5(x) = " << phi5 << endl;
 
-    // Test: Φ₈(x) = x^4 + 1
     ZZX phi8 = cyclotomic_poly(8);
     cout << "Phi_8(x) = " << phi8 << endl;
 
