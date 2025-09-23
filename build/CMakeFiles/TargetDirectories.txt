@@ -1,0 +1,3 @@
+/Users/robertlawrence/hadamard-matrices/build/CMakeFiles/ntl_test.dir
+/Users/robertlawrence/hadamard-matrices/build/CMakeFiles/edit_cache.dir
+/Users/robertlawrence/hadamard-matrices/build/CMakeFiles/rebuild_cache.dir

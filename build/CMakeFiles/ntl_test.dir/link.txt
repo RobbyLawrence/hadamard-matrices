@@ -1,0 +1,1 @@
+/Library/Developer/CommandLineTools/usr/bin/c++  -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/ntl_test.dir/ntl_test.cpp.o -o ntl_test  /opt/homebrew/opt/ntl/lib/libntl.dylib /opt/homebrew/opt/gmp/lib/libgmp.dylib
