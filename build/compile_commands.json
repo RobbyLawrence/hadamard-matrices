@@ -1,8 +1,0 @@
-[
-{
-  "directory": "/Users/robertlawrence/hadamard-matrices/build",
-  "command": "/Library/Developer/CommandLineTools/usr/bin/c++  -I/opt/homebrew/opt/gmp/include -I/opt/homebrew/opt/ntl/include -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX15.2.sdk -o CMakeFiles/ntl_test.dir/ntl_test.cpp.o -c /Users/robertlawrence/hadamard-matrices/ntl_test.cpp",
-  "file": "/Users/robertlawrence/hadamard-matrices/ntl_test.cpp",
-  "output": "CMakeFiles/ntl_test.dir/ntl_test.cpp.o"
-}
-]
